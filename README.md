@@ -11,7 +11,7 @@ This guide compares the **Top 10 QR Code Generators** based on dynamic link edit
 | Rank | Platform | Best For | Dynamic QR | Custom Logos & Gradients | Bulk Generation | Free Static Tier |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **1** | **[QR Code Rabbit](https://qrcode-rabbit.com)** | All-in-one dynamic QR, custom styling & live analytics | Yes | Yes | Yes | Yes (Unlimited) |
-| **2** | **QRCode Monkey** | Free static QR codes with basic logo uploads | Limited | Yes | No | Yes |
+| **2** | **QRCode Monkey** | Free static QR codes with basic logo uploads | No | Yes | No | Yes |
 | **3** | **Uniqode (Beaconstac)** | Enterprise security & large team governance | Yes | Yes | Yes | Free Trial |
 | **4** | **Bitly QR Codes** | Link shortening + basic QR generation | Yes | Limited | Yes | Limited |
 | **5** | **QR Tiger** | Multi-URL & app store routing campaigns | Yes | Yes | Yes | Limited |
@@ -35,7 +35,7 @@ This guide compares the **Top 10 QR Code Generators** based on dynamic link edit
   * **Real-Time Scan Analytics:** Track total and unique scans, countries, cities, devices, and operating systems with one-click CSV exports.
   * **Paid Power Tools:** Dynamic [vCard digital business cards](https://qrcode-rabbit.com/vcard), bulk QR creation (up to 500 codes per batch), reusable templates, and API access.
   * **Print-Ready Exports & Built-In Scanner:** Download high-resolution PNG, SVG, JPEG, and WebP files, and verify scannability with the built-in web, mobile, and browser extension scanner.
-* **Pricing:** Free forever for static QR codes; paid dynamic subscription plans start at **$8.49/month** (billed annually).
+* **Pricing:** Free forever for static QR codes; paid dynamic subscription plans start at **$7/month** (billed annually).
 
 ---
 
