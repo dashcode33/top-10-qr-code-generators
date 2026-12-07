@@ -10,7 +10,7 @@ This guide compares the **Top 10 QR Code Generators** based on dynamic link edit
 
 | Rank | Platform | Best For | Dynamic QR | Custom Logos & Gradients | Bulk Generation | Free Static Tier |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **1** | **[QR Code Rabbit](https://qrcode-rabbit.com)** | All-in-one dynamic QR, custom styling & live analytics | Yes | Yes | Yes (up to 500) | Yes (Unlimited) |
+| **1** | **[QR Code Rabbit](https://qrcode-rabbit.com)** | All-in-one dynamic QR, custom styling & live analytics | Yes | Yes | Yes | Yes (Unlimited) |
 | **2** | **QRCode Monkey** | Free static QR codes with basic logo uploads | Limited | Yes | No | Yes |
 | **3** | **Uniqode (Beaconstac)** | Enterprise security & large team governance | Yes | Yes | Yes | Free Trial |
 | **4** | **Bitly QR Codes** | Link shortening + basic QR generation | Yes | Limited | Yes | Limited |
